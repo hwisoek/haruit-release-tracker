@@ -2,13 +2,13 @@
   "oneStore": {
     "version": "0.6.22",
     "code": 76,
-    "checkedAt": "2026-12-27T06:00:13.186Z"
+    "checkedAt": "2026-12-27T18:08:24.214Z"
   },
   "website": {
-    "version": "0.6.28",
-    "code": 82,
+    "version": "0.6.29",
+    "code": 83,
     "apk": {
-      "sha256": "23ed5a75f0eda1eff81c424c846f8c0f3f42e7a0e6e0224dcca8180acf44c280",
+      "sha256": "ca82caf98117a9e3d6db438bc45d520b0aa819c39f0c4f90ac6352a5059ef52b",
       "certificate": "78c9b628180f93b866ade03afa16467a029f22ed1d2fca96faa21a7e493680b5",
       "permissions": [
         "android.permission.INTERNET",
@@ -27,7 +27,7 @@
         "kr.weekflow.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ]
     },
-    "checkedAt": "2026-12-27T06:00:13.252Z"
+    "checkedAt": "2026-12-27T18:08:24.327Z"
   },
   "github": {
     "issues": [],

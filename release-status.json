@@ -2,7 +2,7 @@
   "oneStore": {
     "version": "0.6.22",
     "code": 76,
-    "checkedAt": "2026-12-28T06:57:52.553Z"
+    "checkedAt": "2026-12-28T22:43:24.775Z"
   },
   "website": {
     "version": "0.6.29",
@@ -27,10 +27,10 @@
         "kr.weekflow.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
       ]
     },
-    "checkedAt": "2026-12-28T06:57:52.655Z"
+    "checkedAt": "2026-12-28T22:43:24.779Z"
   },
   "github": {
     "issues": [],
-    "checkedAt": "2026-12-27T06:00:13.252Z"
+    "checkedAt": "2026-12-28T22:43:24.779Z"
   }
 }
